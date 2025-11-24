@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC01_GET_Invalid_Product_ID</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>441011b3-3a39-4e3c-9dbf-a08b7de1fabc</testCaseGuid>
+</TestCaseEntity>
